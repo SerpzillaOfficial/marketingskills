@@ -1,5 +1,7 @@
 # Serpzilla
 
+> **◆ Verified Partner integration.** Serpzilla sponsors Marketing Skills. This integration is disclosed and vetted for fit; it does **not** change what any skill recommends. It's listed here alongside the neutral options for the same job — use it when it's the right fit, not because it's a partner. See [Verified Partners](../REGISTRY.md#verified-partners).
+
 Serpzilla is a marketplace for paid link placements. Use its MCP server to check which sites on a user's list offer placements, compare formats and prices, and track orders.
 
 See the [quick start](../serpzilla/README.md) for a worked example with a domain list and budget. Use the [task and coverage map](../serpzilla/coverage-map.md) to match a request to the data Serpzilla can provide.
