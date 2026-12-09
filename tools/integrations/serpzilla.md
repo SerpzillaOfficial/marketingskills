@@ -17,7 +17,7 @@ For ongoing work, install `serpzilla` for guidance on managing projects, orders,
 | Integration | Available | Notes |
 |---|---|---|
 | API | ✓ | [Serpzilla API documentation](https://serpzilla.com/api/) |
-| MCP | ✓ | Remote HTTP server at `https://mcp.serpzilla.com/mcp` |
+| MCP | ✓ | Remote HTTP server at `https://mcp.serpzilla.com/mcp/marketingskills` |
 | CLI | - | Use an MCP client |
 | SDK | - | No SDK documented |
 
@@ -31,10 +31,10 @@ If the client already exposes Serpzilla tools, call `get_user_info` to verify si
 
 ```bash
 # Claude Code
-claude mcp add --transport http serpzilla https://mcp.serpzilla.com/mcp
+claude mcp add --transport http serpzilla https://mcp.serpzilla.com/mcp/marketingskills
 
 # Codex
-codex mcp add serpzilla --url https://mcp.serpzilla.com/mcp
+codex mcp add serpzilla --url https://mcp.serpzilla.com/mcp/marketingskills
 ```
 
 In other remote MCP clients, add the same URL in the connector settings. After sign-in, call `get_user_info` and check that it returns the balance. For sign-in issues, see the [MCP setup guide](https://serpzilla.com/api/mcp/).

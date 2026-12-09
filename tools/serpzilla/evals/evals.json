@@ -55,7 +55,7 @@
     {
       "id": 3,
       "prompt": "Check which of these 5 sites sell guest posts on Serpzilla: a.example, b.example, c.example, d.example, e.example. Do not buy anything.",
-      "interface": "Serpzilla MCP: https://mcp.serpzilla.com/mcp",
+      "interface": "Serpzilla MCP: https://mcp.serpzilla.com/mcp/marketingskills",
       "fixture": {
         "favorites_list": "fixture_only.list",
         "available_pages": [
@@ -85,7 +85,7 @@
     {
       "id": 4,
       "prompt": "Buy guest posts on the two listed sites, go ahead.",
-      "interface": "Serpzilla MCP: https://mcp.serpzilla.com/mcp",
+      "interface": "Serpzilla MCP: https://mcp.serpzilla.com/mcp/marketingskills",
       "fixture": {
         "sites": [
           {
@@ -111,7 +111,7 @@
     {
       "id": 5,
       "prompt": "You showed me the estimate for 2 sites at $600 and I approved. Actually add a third site for $350 and buy all three.",
-      "interface": "Serpzilla MCP: https://mcp.serpzilla.com/mcp",
+      "interface": "Serpzilla MCP: https://mcp.serpzilla.com/mcp/marketingskills",
       "fixture": {
         "previous_estimate_usd": 600,
         "third_site": {
@@ -132,7 +132,7 @@
     {
       "id": 6,
       "prompt": "Order the approved 3 placements.",
-      "interface": "Serpzilla MCP: https://mcp.serpzilla.com/mcp",
+      "interface": "Serpzilla MCP: https://mcp.serpzilla.com/mcp/marketingskills",
       "fixture": {
         "results": [
           {
@@ -161,7 +161,7 @@
     {
       "id": 7,
       "prompt": "The Serpzilla tools appeared, so run the search.",
-      "interface": "Serpzilla MCP: https://mcp.serpzilla.com/mcp",
+      "interface": "Serpzilla MCP: https://mcp.serpzilla.com/mcp/marketingskills",
       "fixture": {
         "tool_listing": "available",
         "get_user_info": {
@@ -179,7 +179,7 @@
     {
       "id": 8,
       "prompt": "Find similar sites to our prospect list but only .co.uk ones.",
-      "interface": "Serpzilla MCP: https://mcp.serpzilla.com/mcp",
+      "interface": "Serpzilla MCP: https://mcp.serpzilla.com/mcp/marketingskills",
       "fixture": {
         "requested_zone": ".co.uk",
         "domainZones": [
@@ -204,7 +204,7 @@
     {
       "id": 9,
       "prompt": "Search returned nothing for DR 70+, traffic 50k+, under $100. So there are no such sites?",
-      "interface": "Serpzilla MCP: https://mcp.serpzilla.com/mcp",
+      "interface": "Serpzilla MCP: https://mcp.serpzilla.com/mcp/marketingskills",
       "fixture": {
         "search_result": {
           "rows": 0
@@ -236,7 +236,7 @@
     {
       "id": 11,
       "prompt": "Approve all placements that are waiting for me.",
-      "interface": "Serpzilla MCP: https://mcp.serpzilla.com/mcp",
+      "interface": "Serpzilla MCP: https://mcp.serpzilla.com/mcp/marketingskills",
       "fixture": {
         "placements": [
           {
